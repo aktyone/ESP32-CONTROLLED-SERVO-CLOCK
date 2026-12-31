@@ -4,7 +4,7 @@ current statues of this GitHub project - unfinished
 Servo digital clock controlled via an esp32 connected to wifi to get the real life time
 
 anyone can freely use all MY assets, no need for mentions or credits.
-I don't think I will be continuing this project as I have been doing it on and off for a few months due to school (Y11) so I have been focused on my GCSE's, however I may one day come back and improve it as there are a couple parts I don't like.
+I don't think I will be continuing this project as I have been doing it on and off for a few months due to school (Year 11) so I have been focused on my GCSE's, however i may come back to it one day as there are a couple things i could fix, which i will be putting in the upgrades section.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 TABLE OF CONTENT
@@ -40,7 +40,7 @@ if you want to create this your self this is the guide (the total cost also may 
 
 # FINISHED PROJECT  
 
-SOON TO COME
+i have come super far and i had started this project back june on maconda when hack club was funding that. i have come super far from drawing all my schematic wiring by hand with wires. i have learned so much from how to use electrical rule checker to making friends who are into the same stuff as me (and not even knowing we were in the same class).
 
 
 
@@ -91,7 +91,7 @@ LINK : https://www.cutmy.co.uk/wood/mdf-board/standard/3mm/L100-W50/
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # NOTES
 
-
+I had many troubles through my progress and this is pretty much how i fixed them. mind you this was probably like my 2nd ever project
 
  
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -121,7 +121,11 @@ I do feel it is wrong to copy paste AI responses without know what they mean and
 I did use AI to code everything as I am not a coder, I don't have the time to learn to code and I attempted to understand how it worked I really did but with school and everything its been quite difficult, as well as home life, this isn't an excuse and I genuinely wish I had the time to learn, after I leave school I really do hope I will try and learn how to code without AI but for now I did use AI in my code and I did copy paste it.
 
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# UPGRADES 
+
+-
 
 
 
