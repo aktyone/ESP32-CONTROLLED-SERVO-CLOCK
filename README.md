@@ -3,8 +3,6 @@ current statues of this GitHub project - unfinished
 # ESP32-CONTROLLED-SERVO-CLOCK
 Servo digital clock controlled via an esp32 connected to wifi to get the real life time
 
-anyone can freely use all MY assets, no need for mentions or credits.
-I don't think I will be continuing this project as I have been doing it on and off for a few months due to school (Year 11) so I have been focused on my GCSE's, however i may come back to it one day as there are a couple things i could fix, which i will be putting in the upgrades section.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 TABLE OF CONTENT
@@ -92,6 +90,10 @@ LINK : https://www.cutmy.co.uk/wood/mdf-board/standard/3mm/L100-W50/
 # NOTES
 
 I had many troubles through my progress and this is pretty much how i fixed them. mind you this was probably like my 2nd ever project
+
+-anyone can freely use all MY assets, no need for mentions or credits.
+I don't think I will be continuing this project as I have been doing it on and off for a few months due to school (Year 11) so I have been focused on my GCSE's, however i may come back to it one day as there are a couple things i could fix, which i will be putting in the upgrades section.
+
 
  
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
