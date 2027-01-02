@@ -50,7 +50,7 @@ I have come super far ever since I had started this project back June on Macondo
 
 alright so you want to built my crappy little clock your self.
 
-quick note: you dont have to use EXACTLY what i use this is just what I personally used, if you find something cheaper or better please use that this is just how I my self did it, please experiment with different things.
+quick note: you don't have to use EXACTLY what I use this is just what I personally used, if you find something cheaper or better please use that this is just how I my self did it, please experiment with different things.
 
 I bought most of my stuff from amazon.
 
@@ -61,7 +61,7 @@ TOTAL COST:
 -----------------------------------------------------------------------------------------------------------------------------------
 # tools
 
--3d Printer, doesn't need to be very big ( i used the Creality Ender-3 V3 SE)
+-3d Printer, doesn't need to be very big ( I used the Creality Ender-3 V3 SE)
 
 -soldering iron, I used the FNIRSI HS-02A
 
@@ -83,7 +83,7 @@ TOTAL COST:
 ------------------------------------------------------------------------------------------------------------------------------------
 ### ESP32
 
-the brains of the operation (the microcontroller, but just about any thing should work that connects to wifi, eg: seed studio esp32 c3)
+the brains of the operation (the microcontroller, but any WIFI able ESP should work, e.g. seed studio esp32 c3 [link](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AY6E962Z_qXFC_s44dhfpcpMxD0mapp11ouMChXeH1UdkA34S8Y6iYx0))
 
 **Quantity Needed:** 1
 **LINK** - [ESP32 Development Board](https://www.amazon.co.uk/dp/B0B4DPKJTQ)
