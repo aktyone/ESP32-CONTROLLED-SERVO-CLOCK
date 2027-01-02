@@ -68,9 +68,11 @@ TOTAL COST:
 -drill 
 
 ------------------------------------------------------------------------------------------------------------------------------------
+
 # Components
   and stuff
 
+------------------------------------------------------------------------------------------------------------------------------------
 ### 
 
 
@@ -78,8 +80,7 @@ TOTAL COST:
 **LINK** - []()
 **Notes:**
 
-
-
+------------------------------------------------------------------------------------------------------------------------------------
 ### ESP32
 
 the brains of the operation (the microcontroller, but just about any thing should work that connects to wifi, eg: seed studio esp32 c3)
@@ -89,7 +90,7 @@ the brains of the operation (the microcontroller, but just about any thing shoul
 **Notes:** I bought a pack of 2 as I needed an extra one for other projects but just about any esp32 like this one should work
 
 
-
+------------------------------------------------------------------------------------------------------------------------------------
 ### SERVOS
 motors that will move the segments
 
@@ -99,7 +100,7 @@ motors that will move the segments
 **Notes:** I have used both and they seem to work fine and have practically the same horn. quality may vary and they are also quite noisy but due to the amount needed for this project I tried to cut costs as much as I could. better alternative may exist.
 
 
-
+------------------------------------------------------------------------------------------------------------------------------------
 ### 5V Power Supply (10A)
 
 better, cheaper power supply may exist but I wanted this to be closed and safe unlike another power supply I tried where I had to connect bare mains wires (very dangerous 240V) so I went with this as I also have a cat and I didn't want wany accidents happening
@@ -109,7 +110,7 @@ better, cheaper power supply may exist but I wanted this to be closed and safe u
 **Notes:** i love this power supply, it worked quite well no complaints except that it has a barrel connecter so u will need an adapter (barrel adapter pack- I bought and used these)[https://www.amazon.co.uk/HANZMQIYJJ-Connector-Terminal-Suitable-Security/dp/B0GGHCNSW7?pd_rd_w=3VT8v&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=0QFZW6HYTMXVZ055RR77&pd_rd_wg=cUBKi&pd_rd_r=ccb2d626-c053-4f3a-aa24-65777b2916d8&pd_rd_i=B0GGHCNSW7&psc=1&ref_=pd_basp_d_rpt_ba_s_0_2_i ] of course you could strip the cable and not need a connector but i liked how easily and adapter was to disconnect and I haven't tried stripping it and using the bare wire as it may be dangerous.
 
 
-
+------------------------------------------------------------------------------------------------------------------------------------
 ### Wooden Board
 
 I bought this cut to the size where I wanted it to fit on my wall and I intended to cut it after I had placed all the servos and stuff so the size I use may not fit your wall, please check before buying.
@@ -119,7 +120,7 @@ I bought this cut to the size where I wanted it to fit on my wall and I intended
 **Notes:** I didn't buy primer or rounded corner but they may have made the spray paint stick better and the corners look nicer and less dangerous, if you do get them please message me if they are worth the money. oh also you can use like anything u want just need to be able to stick the servos on eg: ply wood (experiment Ur self this whole project is more of a guide or blueprint for others to use)
 
 
-
+------------------------------------------------------------------------------------------------------------------------------------
 ### Spray paint
 
 I wanted my background white and the segments a different colour so they would stand out, this is not necessary purely an aesthetical choice
@@ -129,7 +130,7 @@ I wanted my background white and the segments a different colour so they would s
 **Notes:** please feel free to experiment different colours and stuff. also primer on your wooden board MAY make the spray stick better however I haven't tested that. also for the texture I wanted I used the lid to make little scratches and dents etc just for aesthetics. also paint the board outside in with newspaper on the ground, read the can and follow the instructions, I did 2 coats of this and I liked the result.
 
 
-
+------------------------------------------------------------------------------------------------------------------------------------
  ### Hot Glue and blue tac
  
  used to attach servo horn to segment and servo to board, use may vary.
