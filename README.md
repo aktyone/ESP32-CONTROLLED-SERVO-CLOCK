@@ -71,66 +71,72 @@ TOTAL COST:
 # Components
   and stuff
 
--
+### 
 
 
-- Quantity Needed: 
-- LINK - []()
-- Notes:
+- **Quantity Needed:**
+- **LINK** - []()
+- **Notes:**
 
 
 
--ESP32
+### ESP32
+
 the brains of the operation (the microcontroller, but just about any thing should work that connects to wifi, eg: seed studio esp32 c3)
 
-- Quantity Needed: 1
-- LINK - [ESP32 Development Board](https://www.amazon.co.uk/dp/B0B4DPKJTQ)
-- Notes: I bought a pack of 2 as I needed an extra one for other projects but just about any esp32 like this one should work
+- **Quantity Needed:** 1
+- **LINK** - [ESP32 Development Board](https://www.amazon.co.uk/dp/B0B4DPKJTQ)
+- **Notes:** I bought a pack of 2 as I needed an extra one for other projects but just about any esp32 like this one should work
 
 
 
--SERVOS
+### SERVOS
 motors that will move the segments
 
-- Quantity Needed: 21-28
-- LINK - [servos I used link 1](https://www.amazon.co.uk/Helicopter-Airplane-Compatible-Projects-Raspberry/dp/B0H8SDQPG5?pd_rd_w=ZmT1P&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=Q4TAVBNY9TQW4YQFSXTF&pd_rd_wg=BXO0u&pd_rd_r=ef14536b-7203-4f5d-b76e-1259ac5a05e0&pd_rd_i=B0H8SDQPG5&psc=1&ref_=pd_basp_d_rpt_ba_s_0_1_i) [2nd servo link](https://www.amazon.co.uk/Helicopter-Airplane-Control-Compatible-Arduino/dp/B0FGJRQC5S?pd_rd_w=ZmT1P&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=Q4TAVBNY9TQW4YQFSXTF&pd_rd_wg=BXO0u&pd_rd_r=ef14536b-7203-4f5d-b76e-1259ac5a05e0&pd_rd_i=B0FGJRQC5S&psc=1&ref_=pd_basp_d_rpt_ba_s_0_2_i  )
-- Notes: I have used both and they seem to work fine and have practically the same horn. quality may vary and they are also quite noisy but due to the amount needed for this project I tried to cut costs as much as I could. better alternative may exist.
+
+- **Quantity Needed:** 21-28
+- **LINK** - [servos I used link 1](https://www.amazon.co.uk/Helicopter-Airplane-Compatible-Projects-Raspberry/dp/B0H8SDQPG5?pd_rd_w=ZmT1P&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=Q4TAVBNY9TQW4YQFSXTF&pd_rd_wg=BXO0u&pd_rd_r=ef14536b-7203-4f5d-b76e-1259ac5a05e0&pd_rd_i=B0H8SDQPG5&psc=1&ref_=pd_basp_d_rpt_ba_s_0_1_i) [2nd servo link](https://www.amazon.co.uk/Helicopter-Airplane-Control-Compatible-Arduino/dp/B0FGJRQC5S?pd_rd_w=ZmT1P&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=Q4TAVBNY9TQW4YQFSXTF&pd_rd_wg=BXO0u&pd_rd_r=ef14536b-7203-4f5d-b76e-1259ac5a05e0&pd_rd_i=B0FGJRQC5S&psc=1&ref_=pd_basp_d_rpt_ba_s_0_2_i  )
+- **Notes:** I have used both and they seem to work fine and have practically the same horn. quality may vary and they are also quite noisy but due to the amount needed for this project I tried to cut costs as much as I could. better alternative may exist.
 
 
 
--5V Power Supply (10A)
+### 5V Power Supply (10A)
+
 better, cheaper power supply may exist but I wanted this to be closed and safe unlike another power supply I tried where I had to connect bare mains wires (very dangerous 240V) so I went with this as I also have a cat and I didn't want wany accidents happening
 
-- Quantity Needed: 1
-- LINK - [amazon link](https://www.amazon.co.uk/AC100-240V-Transformers-Wireless-Connector-5-5mmx2-1mm-5V-10A-50W/dp/B07P7FGKN6?pd_rd_w=HyphP&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=6H7QS6ERVYWPSGXQ0P99&pd_rd_wg=b2mVk&pd_rd_r=4a0396e9-2759-4ee9-b6d5-a35ac104a100&pd_rd_i=B07P7FGKN6&ref_=pd_basp_d_rpt_ba_s_0_3_i&th=1 )
-- Notes: i love this power supply, it worked quite well no complaints except that it has a barrel connecter so u will need an adapter (barrel adapter pack- I bought and used these)[https://www.amazon.co.uk/HANZMQIYJJ-Connector-Terminal-Suitable-Security/dp/B0GGHCNSW7?pd_rd_w=3VT8v&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=0QFZW6HYTMXVZ055RR77&pd_rd_wg=cUBKi&pd_rd_r=ccb2d626-c053-4f3a-aa24-65777b2916d8&pd_rd_i=B0GGHCNSW7&psc=1&ref_=pd_basp_d_rpt_ba_s_0_2_i ] of course you could strip the cable and not need a connector but i liked how easily and adapter was to disconnect and I haven't tried stripping it and using the bare wire as it may be dangerous.
+- **Quantity Needed:** 1
+- **LINK** - [amazon link](https://www.amazon.co.uk/AC100-240V-Transformers-Wireless-Connector-5-5mmx2-1mm-5V-10A-50W/dp/B07P7FGKN6?pd_rd_w=HyphP&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=6H7QS6ERVYWPSGXQ0P99&pd_rd_wg=b2mVk&pd_rd_r=4a0396e9-2759-4ee9-b6d5-a35ac104a100&pd_rd_i=B07P7FGKN6&ref_=pd_basp_d_rpt_ba_s_0_3_i&th=1 )
+- **Notes:** i love this power supply, it worked quite well no complaints except that it has a barrel connecter so u will need an adapter (barrel adapter pack- I bought and used these)[https://www.amazon.co.uk/HANZMQIYJJ-Connector-Terminal-Suitable-Security/dp/B0GGHCNSW7?pd_rd_w=3VT8v&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=0QFZW6HYTMXVZ055RR77&pd_rd_wg=cUBKi&pd_rd_r=ccb2d626-c053-4f3a-aa24-65777b2916d8&pd_rd_i=B0GGHCNSW7&psc=1&ref_=pd_basp_d_rpt_ba_s_0_2_i ] of course you could strip the cable and not need a connector but i liked how easily and adapter was to disconnect and I haven't tried stripping it and using the bare wire as it may be dangerous.
 
 
 
--wooden board
+### Wooden Board
+
 I bought this cut to the size where I wanted it to fit on my wall and I intended to cut it after I had placed all the servos and stuff so the size I use may not fit your wall, please check before buying.
 
-- Quantity Needed: 1 
-- LINK - [MY CUT website with my measuremnts](https://www.cutmy.co.uk/wood/mdf-board/standard/3mm/L100-W50/ )
-- Notes: I didn't buy primer or rounded corner but they may have made the spray paint stick better and the corners look nicer and less dangerous, if you do get them please message me if they are worth the money. oh also you can use like anything u want just need to be able to stick the servos on eg: ply wood (experiment Ur self this whole project is more of a guide or blueprint for others to use)
+- **Quantity Needed:** 1 
+- **LINK** - [MY CUT website with my measuremnts](https://www.cutmy.co.uk/wood/mdf-board/standard/3mm/L100-W50/ )
+- **Notes:** I didn't buy primer or rounded corner but they may have made the spray paint stick better and the corners look nicer and less dangerous, if you do get them please message me if they are worth the money. oh also you can use like anything u want just need to be able to stick the servos on eg: ply wood (experiment Ur self this whole project is more of a guide or blueprint for others to use)
 
 
 
-- Spray paint
+### Spray paint
+
 I wanted my background white and the segments a different colour so they would stand out, this is not necessary purely an aesthetical choice
 
-- Quantity Needed: 1 or 2
-- LINK - [spray paint can (black) bought on amazon](https://www.amazon.co.uk/Quick-Colour-Black-Satin-Spray/dp/B0DQ5X5J47?pd_rd_w=IT6q0&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=1RF658MYAMMREWQJY3HB&pd_rd_wg=SnNvU&pd_rd_r=1b2500d5-9960-4874-b2db-0d5a4c66d611&pd_rd_i=B0DQ5X5J47&ref_=pd_basp_d_rpt_ba_s_0_2_i&th=1 )
-- Notes: please feel free to experiment different colours and stuff. also primer on your wooden board MAY make the spray stick better however I haven't tested that. also for the texture I wanted I used the lid to make little scratches and dents etc just for aesthetics. also paint the board outside in with newspaper on the ground, read the can and follow the instructions, I did 2 coats of this and I liked the result.
+- **Quantity Needed:** 1 or 2
+- **LINK** - [spray paint can (black) bought on amazon](https://www.amazon.co.uk/Quick-Colour-Black-Satin-Spray/dp/B0DQ5X5J47?pd_rd_w=IT6q0&content-id=amzn1.sym.2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_p=2da928d6-f2b9-47b7-8022-e0d23c04cce8&pf_rd_r=1RF658MYAMMREWQJY3HB&pd_rd_wg=SnNvU&pd_rd_r=1b2500d5-9960-4874-b2db-0d5a4c66d611&pd_rd_i=B0DQ5X5J47&ref_=pd_basp_d_rpt_ba_s_0_2_i&th=1 )
+- **Notes:** please feel free to experiment different colours and stuff. also primer on your wooden board MAY make the spray stick better however I haven't tested that. also for the texture I wanted I used the lid to make little scratches and dents etc just for aesthetics. also paint the board outside in with newspaper on the ground, read the can and follow the instructions, I did 2 coats of this and I liked the result.
 
 
 
- -Hot Glue and blue tac
+ ### Hot Glue and blue tac
+ 
  used to attach servo horn to segment and servo to board, use may vary.
 
-- Quantity Needed: depends on use but quite a bit of both, I used like a half a pack of blue tac and too many glue sticks to count, but you may need more  glue sticks: like 5  blue tac: 1-2 packs
-- LINK - [blue tac link from amazon](https://www.amazon.co.uk/dp/B08TTHRXMV?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1) saddly i have no link for the glue sticks and glue gun as i had them laying around my house (sorry....)
-- Notes: they both have strength and weaknesses but I used the blue tack for the segment to horn attachment and the hot glue for servo to board. the hot glue holds really well but is hard to remove and the blue tac is easy to manipulate and change even after sticking but it doesn't hold as well, not recommended for servo to board attachment.
+- **Quantity Needed:** depends on use but quite a bit of both, I used like a half a pack of blue tac and too many glue sticks to count, but you may need more  glue sticks: like 5  blue tac: 1-2 packs
+- **LINK** - [blue tac link from amazon](https://www.amazon.co.uk/dp/B08TTHRXMV?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1) saddly i have no link for the glue sticks and glue gun as i had them laying around my house (sorry....)
+- **Notes:** they both have strength and weaknesses but I used the blue tack for the segment to horn attachment and the hot glue for servo to board. the hot glue holds really well but is hard to remove and the blue tac is easy to manipulate and change even after sticking but it doesn't hold as well, not recommended for servo to board attachment.
 
 
 
