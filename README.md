@@ -61,8 +61,10 @@ TOTAL COST:
 -----------------------------------------------------------------------------------------------------------------------------------
 # tools
 
--3d Printer, doesn't need to be very big ( i used the Creality Ender-3 V3 SE 
+-3d Printer, doesn't need to be very big ( i used the Creality Ender-3 V3 SE)
+
 -soldering iron, I used the FNIRSI HS-02A
+
 -drill 
 
 ------------------------------------------------------------------------------------------------------------------------------------
